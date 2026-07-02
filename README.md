@@ -1,16 +1,55 @@
-## Hi there 👋
+# Hi 👋 I'm Hitali Fulekar
 
-<!--
-**HitaliFulekar/HitaliFulekar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE Student at NIT Jalandhar
 
-Here are some ideas to get you started:
+💻 Passionate about Full Stack Development, AI/ML and Data Structures & Algorithms.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 Tech Stack
+
+- C++
+- Python
+- JavaScript
+- React.js
+- Node.js
+- Express.js
+- MongoDB
+- SQL
+- HTML
+- CSS
+- Tailwind CSS
+
+---
+
+## 🌟 Featured Projects
+
+### 🏠 Homigo
+AI-powered roommate matching system using the MERN stack.
+
+🔗 Live Demo: https://homigo-roommate-matching-system.vercel.app/
+
+🔗 Repository:
+https://github.com/HitaliFulekar/Homigo-Roommate-Matching-System
+
+---
+
+### 🩸 Aarogya
+
+Blood Request Form Verification System using OCR + Machine Learning.
+
+🔗 Live Demo:
+https://aarogya-verification.streamlit.app/
+
+🔗 Repository:
+https://github.com/HitaliFulekar/aarogya-prescription-verification
+
+---
+
+## 📫 Connect with me
+
+GitHub:
+https://github.com/HitaliFulekar
+
+LinkedIn:
+www.linkedin.com/in/hitali-fulekar-496165302
