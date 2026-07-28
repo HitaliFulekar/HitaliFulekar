@@ -1,28 +1,58 @@
 # Hi 👋 I'm Hitali Fulekar
 
-🎓 B.Tech CSE Student at NIT Jalandhar
+🎓 B.Tech Computer Science & Engineering student at NIT Jalandhar
 
-💻 Passionate about Full Stack Development, AI/ML and Data Structures & Algorithms.
+💻 Passionate about building scalable web applications, backend systems, and AI-powered solutions.
 
+🚀 Interested in Full-Stack Development, Java Spring Boot, MERN Stack, and Machine Learning.
 ---
 
 ## 🚀 Tech Stack
 
-- C++
-- Python
-- JavaScript
-- React.js
-- Node.js
-- Express.js
-- MongoDB
-- SQL
-- HTML
-- CSS
-- Tailwind CSS
+Languages
+• C++
+• Python
+• JavaScript
+• TypeScript
+• SQL
+
+Frontend
+• React
+• HTML
+• CSS
+• Tailwind CSS
+
+Backend
+• Node.js
+• Express.js
+• Spring Boot
+• REST APIs
+
+Database
+• MongoDB Atlas
+• SQL
+
+Tools
+• Git
+• GitHub
+• Postman
+• Linux
 
 ---
 
 ## 🌟 Featured Projects
+
+🎉 Eventora
+
+A modern full-stack Event Management Platform where users can host, discover and book events securely.
+
+🔗 Live Demo:
+https://eventora-cbac.vercel.app
+
+🔗 Repository:
+https://github.com/HitaliFulekar/Eventora
+
+---
 
 ### 🏠 Homigo
 AI-powered roommate matching system using the MERN stack.
